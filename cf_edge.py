@@ -15,7 +15,6 @@ from typing import Any
 
 # Curated China-friendly Cloudflare CDN edge domains (no third-party proxy/SSTP hops).
 DEFAULT_EDGE_HOSTS: list[tuple[str, int, str]] = [
-    ("www.cloudflare-cn.com", 443, "CF-CN"),
     ("saas.sin.fan", 443, "CF-SaaS"),
     ("cf.090227.xyz", 443, "CF-090227"),
     ("cloudflare.182682.xyz", 443, "CF-182682"),
